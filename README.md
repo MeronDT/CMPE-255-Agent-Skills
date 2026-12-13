@@ -7,7 +7,7 @@ does every mechanical step and enforces the rules that keep the numbers honest:
 no leakage, one sklearn Pipeline, a stratified split locked before any analysis,
 baselines plus several metrics, and a hold-out opened exactly once.
 
-- Video walkthrough: `<YouTube link>`
+- Video walkthrough: https://youtu.be/kwJr9dufRNw
 - Skills: [.claude/skills/](.claude/skills/) · Agents: [.claude/agents/](.claude/agents/) · Orchestrator: [.claude/commands/ds-team.md](.claude/commands/ds-team.md)
 - Run reports: [runs/titanic/REPORT.md](runs/titanic/REPORT.md) · [runs/adult/REPORT.md](runs/adult/REPORT.md)
 - Where the skills come from, and gaps found in existing skills: [docs/skill-sources.md](docs/skill-sources.md)
