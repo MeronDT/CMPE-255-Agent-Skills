@@ -1,0 +1,40 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Bash|PowerShell|Grep|Glob|Edit|Write|NotebookEdit",
+        "hooks": [
+          { "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard_holdout.py\"" }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python -m dsguard:*)",
+      "Bash(.venv/bin/python -m dsguard:*)",
+      "Bash(python -m dsguard:*)",
+      "Bash(.venv/Scripts/python -c:*)",
+      "Bash(.venv/bin/python -c:*)",
+      "Bash(head:*)",
+      "Bash(ls:*)",
+      "Bash(cat runs/:*)",
+      "Read",
+      "Glob",
+      "Grep",
+      "Write(runs/**)",
+      "Edit(runs/**)"
+    ],
+    "deny": [
+      "Read(runs/*/sealed/**)",
+      "Edit(runs/*/sealed/**)",
+      "Write(runs/*/sealed/**)",
+      "Edit(dsguard/**)",
+      "Edit(configs/**)",
+      "Edit(tests/**)",
+      "Write(dsguard/**)",
+      "Write(configs/**)",
+      "Write(tests/**)"
+    ]
+  }
+}

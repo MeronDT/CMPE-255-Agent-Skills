@@ -1,0 +1,21 @@
+{
+  "dataset": "titanic",
+  "seed": 255,
+  "test_size": 0.2,
+  "stratified_on": "survived",
+  "n_raw_rows": 1309,
+  "n_exact_duplicates_dropped": 0,
+  "n_train": 1047,
+  "n_test": 262,
+  "positive_rate_train": 0.382,
+  "positive_rate_test": 0.3817,
+  "test_rows_with_feature_twin_in_train": 0,
+  "group_overlap_fraction": {
+    "ticket": 0.4237
+  },
+  "raw_sha256": "e1a88eecfbb7c0fd5f33269d9b9982362b7f891e8739a691ad435f63cbc4ee06",
+  "train_sha256": "e007a9814e908f273230079be5c546a9a7f5926519be3fe1984fb89efc681bfb",
+  "test_sha256": "8141c072dc61515472240e54f1c90cf79f8f697290391d54eb5321acb89deaf9",
+  "relocked": false,
+  "forced_new_split": false
+}

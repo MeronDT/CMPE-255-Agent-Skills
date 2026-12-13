@@ -1,0 +1,172 @@
+{
+  "dataset": "titanic",
+  "rows_probed": 1047,
+  "probed_on": "train only",
+  "thresholds": {
+    "stop_auc": 0.9,
+    "review_auc": 0.8
+  },
+  "columns": [
+    {
+      "column": "pclass",
+      "kind": "numeric",
+      "n_unique": 3,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.6776,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "name",
+      "kind": "categorical/text",
+      "n_unique": 1046,
+      "missing_rate": 0.0,
+      "single_feature_auc": null,
+      "missingness_auc": null,
+      "flags": [
+        "identifier-like text (1046 distinct values in 1047 rows); raw values cannot generalise, and shared values can leak across rows"
+      ],
+      "severity": "review"
+    },
+    {
+      "column": "sex",
+      "kind": "categorical/text",
+      "n_unique": 2,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.7662,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "age",
+      "kind": "numeric",
+      "n_unique": 94,
+      "missing_rate": 0.2082,
+      "single_feature_auc": 0.5578,
+      "missingness_auc": 0.5451,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "sibsp",
+      "kind": "numeric",
+      "n_unique": 7,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.5811,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "parch",
+      "kind": "numeric",
+      "n_unique": 8,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.5851,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "ticket",
+      "kind": "categorical/text",
+      "n_unique": 745,
+      "missing_rate": 0.0,
+      "single_feature_auc": null,
+      "missingness_auc": null,
+      "flags": [
+        "identifier-like text (745 distinct values in 1047 rows); raw values cannot generalise, and shared values can leak across rows"
+      ],
+      "severity": "review"
+    },
+    {
+      "column": "fare",
+      "kind": "numeric",
+      "n_unique": 243,
+      "missing_rate": 0.001,
+      "single_feature_auc": 0.678,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "cabin",
+      "kind": "categorical/text",
+      "n_unique": 151,
+      "missing_rate": 0.7689,
+      "single_feature_auc": 0.647,
+      "missingness_auc": 0.6427,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "embarked",
+      "kind": "categorical/text",
+      "n_unique": 3,
+      "missing_rate": 0.0019,
+      "single_feature_auc": 0.5932,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "boat",
+      "kind": "categorical/text",
+      "n_unique": 25,
+      "missing_rate": 0.6304,
+      "single_feature_auc": 0.9714,
+      "missingness_auc": 0.9676,
+      "flags": [
+        "single-feature ROC-AUC 0.971 >= 0.9: one column almost determines the target; check whether it is recorded after the outcome",
+        "pure category: boat='10' has 24 rows, 100.0% positive",
+        "pure category: boat='11' has 21 rows, 100.0% positive",
+        "pure category: boat='13' has 31 rows, 100.0% positive",
+        "pure category: boat='14' has 23 rows, 100.0% positive",
+        "pure category: boat='15' has 34 rows, 100.0% positive",
+        "pure category: boat='3' has 22 rows, 100.0% positive",
+        "pure category: boat='4' has 24 rows, 100.0% positive",
+        "pure category: boat='5' has 24 rows, 100.0% positive",
+        "pure category: boat='9' has 21 rows, 100.0% positive"
+      ],
+      "severity": "stop"
+    },
+    {
+      "column": "body",
+      "kind": "numeric",
+      "n_unique": 100,
+      "missing_rate": 0.9045,
+      "single_feature_auc": 0.5773,
+      "missingness_auc": 0.5773,
+      "flags": [
+        "outcome-only field: filled in for 100 rows and 0.0% of them are the positive class; a field recorded for only one outcome is usually written after it"
+      ],
+      "severity": "stop",
+      "outcome_only_field": true
+    },
+    {
+      "column": "home.dest",
+      "kind": "categorical/text",
+      "n_unique": 304,
+      "missing_rate": 0.426,
+      "single_feature_auc": 0.6406,
+      "missingness_auc": 0.6019,
+      "flags": [],
+      "severity": "ok"
+    }
+  ],
+  "must_drop": [
+    "boat",
+    "body"
+  ],
+  "needs_judgment": [
+    "name",
+    "ticket"
+  ],
+  "redundant_pairs": [],
+  "split_findings": [
+    "0% of test rows share a 'ticket' value with a training row. Do not build target statistics per 'ticket' group (e.g. group survival rate): they would leak labels."
+  ],
+  "decision": "fix-first"
+}

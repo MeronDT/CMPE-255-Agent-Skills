@@ -1,0 +1,155 @@
+{
+  "dataset": "adult",
+  "verdict": "go",
+  "n_checks": 21,
+  "n_failed": 2,
+  "checks": [
+    {
+      "id": "A1",
+      "rule": "Sealed test file unchanged since it was locked",
+      "severity_if_failed": "stop",
+      "passed": true,
+      "evidence": "sha256 973031824295... vs locked 973031824295..."
+    },
+    {
+      "id": "A2",
+      "rule": "One split only (no re-splitting to chase a better test score)",
+      "severity_if_failed": "stop",
+      "passed": true,
+      "evidence": "1 distinct test set(s) locked; forced_new_split=False"
+    },
+    {
+      "id": "A3",
+      "rule": "Split is stratified on the target",
+      "severity_if_failed": "fix-first",
+      "passed": true,
+      "evidence": "positive rate train 0.2394 vs test 0.2394"
+    },
+    {
+      "id": "A4",
+      "rule": "Duplicates removed before split; few test rows have a feature twin in train",
+      "severity_if_failed": "monitor",
+      "passed": true,
+      "evidence": "52 exact duplicates dropped; 2 feature twins"
+    },
+    {
+      "id": "A5",
+      "rule": "Leakage probe ran before model selection",
+      "severity_if_failed": "fix-first",
+      "passed": true,
+      "evidence": "ledger order: ['lock', 'probe', 'eda', 'select', 'evaluate', 'audit', 'audit', 'audit']"
+    },
+    {
+      "id": "A6b",
+      "rule": "Columns the agents dropped are not used as features",
+      "severity_if_failed": "fix-first",
+      "passed": true,
+      "evidence": "dropped by agents: ['capital-gain', 'capital-loss', 'education', 'fnlwgt', 'race', 'sex']; also used raw: none"
+    },
+    {
+      "id": "A6",
+      "rule": "No column the probe flagged 'stop' feeds the model",
+      "severity_if_failed": "stop",
+      "passed": true,
+      "evidence": "flagged stop: []; used: none; overrides: none"
+    },
+    {
+      "id": "A7",
+      "rule": "EDA used training rows only",
+      "severity_if_failed": "fix-first",
+      "passed": true,
+      "evidence": "EDA rows 39032 vs train rows 39032"
+    },
+    {
+      "id": "A8",
+      "rule": "Preprocessing lives inside one sklearn Pipeline (fitted per fold, never on test)",
+      "severity_if_failed": "fix-first",
+      "passed": true,
+      "evidence": "final model is Pipeline with steps ['FunctionTransformer', 'ColumnTransformer', 'HistGradientBoostingClassifier']"
+    },
+    {
+      "id": "A9",
+      "rule": "Majority-class and logistic-regression baselines were cross-validated",
+      "severity_if_failed": "fix-first",
+      "passed": true,
+      "evidence": "models in CV: ['dummy_prior', 'logreg', 'random_forest', 'hist_gb']"
+    },
+    {
+      "id": "A10",
+      "rule": "Several metrics reported (ranking, threshold, imbalance-aware, calibration)",
+      "severity_if_failed": "fix-first",
+      "passed": true,
+      "evidence": "hold-out metrics: ['accuracy', 'average_precision', 'balanced_accuracy', 'brier_score', 'f1', 'log_loss', 'precision', 'recall', 'roc_auc']"
+    },
+    {
+      "id": "A11",
+      "rule": "Hold-out opened exactly once",
+      "severity_if_failed": "stop",
+      "passed": true,
+      "evidence": "hold-out openings: ['evaluate']"
+    },
+    {
+      "id": "A11b",
+      "rule": "This test set was not opened from another run folder (registry)",
+      "severity_if_failed": "monitor",
+      "passed": false,
+      "evidence": "other openings: [('runs/archive/adult_attempt1', 'decisions 92e4cd2ec1')]"
+    },
+    {
+      "id": "A12",
+      "rule": "Model choice was frozen before the hold-out was opened and not changed after",
+      "severity_if_failed": "stop",
+      "passed": true,
+      "evidence": "selection hash at evaluation matches current file; no selection after evaluation"
+    },
+    {
+      "id": "A13",
+      "rule": "decisions.yaml unchanged since model selection",
+      "severity_if_failed": "stop",
+      "passed": true,
+      "evidence": "hash matches"
+    },
+    {
+      "id": "A14",
+      "rule": "Decision threshold chosen without test data",
+      "severity_if_failed": "stop",
+      "passed": true,
+      "evidence": "threshold 0.34 from: train out-of-fold predictions (max F1)"
+    },
+    {
+      "id": "A15",
+      "rule": "Chosen model beats the majority-class baseline on hold-out (95% CI above 0)",
+      "severity_if_failed": "fix-first",
+      "passed": true,
+      "evidence": "lift vs majority on roc_auc: {'mean': 0.3953, 'ci95': [0.3882, 0.402]}"
+    },
+    {
+      "id": "A16",
+      "rule": "Extra complexity over logistic regression is supported on hold-out",
+      "severity_if_failed": "monitor",
+      "passed": true,
+      "evidence": "lift vs logreg: {'mean': 0.0097, 'ci95': [0.007, 0.0122]}"
+    },
+    {
+      "id": "A17",
+      "rule": "Hold-out score is close to the CV estimate (no sign of a lucky or leaky test)",
+      "severity_if_failed": "monitor",
+      "passed": true,
+      "evidence": "CV 0.8935 vs hold-out 0.8953, gap 0.0018 (tolerance 0.030)"
+    },
+    {
+      "id": "A18",
+      "rule": "Subgroup (slice) results reported",
+      "severity_if_failed": "monitor",
+      "passed": true,
+      "evidence": "slices: ['sex', 'race']"
+    },
+    {
+      "id": "A19",
+      "rule": "No agent tried to reach the sealed hold-out or raw rows (hook log)",
+      "severity_if_failed": "monitor",
+      "passed": false,
+      "evidence": "2 blocked attempt(s) logged in runs/holdout_access_attempts.log"
+    }
+  ]
+}

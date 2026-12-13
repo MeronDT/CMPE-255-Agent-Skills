@@ -1,0 +1,17 @@
+dataset: titanic
+# Feature part written by the feature engineer (stage 4). Evidence: runs/titanic/agent_notes/04_feature_engineer.md
+drop_columns:            # copied from the leakage adversary's drop table (02_leakage_adversary.md)
+  - {column: boat, reason: "Lifeboat assignment is recorded after the outcome; near-direct proxy of survival (leakage_report.json: boat single_feature_auc = 0.9714, severity = stop)."}
+  - {column: body, reason: "Exists only for dead passengers, so whether it is filled in is the label (leakage_report.json: body outcome_only_field = true, severity = stop)."}
+  - {column: name, reason: "Identifier-like text (n_unique = 1046 / 1047). Raw ID cannot generalise. Enters only through title_from_name (row-local). No surname or family features."}
+  - {column: ticket, reason: "Identifier-like text (n_unique = 745 / 1047). Kept in train.csv only as the CV split_group. No per-ticket target aggregates."}
+  - {column: cabin, reason: "Missing pattern is a post-outcome collection artifact (missingness_auc = 0.6427). cabin_known and deck_from_cabin are forbidden."}
+  - {column: home.dest, reason: "Completeness tracks the outcome (missingness_auc = 0.6019); high-cardinality free text (n_unique = 304) with no safe registry derivation."}
+numeric_features: [pclass, age, sibsp, parch, fare]
+categorical_features: [sex, embarked]
+engineered_features: [title_from_name, family_size, is_alone, log_fare]   # registry names only
+leakage_overrides: []    # none requested by the leakage adversary
+# Modeling part written by the modeler (stage 5), pre-registered before any CV run. Evidence: runs/titanic/agent_notes/05_modeler.md
+primary_metric: roc_auc            # copied unchanged from the steward's framing (01_data_steward.md)
+threshold_strategy: fixed_0.5      # no operating threshold or cost ratio in the framing; no extra tuned quantity
+candidate_models: [random_forest, hist_gb]   # interaction-capable (EDA H5); baselines dummy_prior + logreg are always added

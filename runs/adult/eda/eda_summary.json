@@ -1,0 +1,425 @@
+{
+  "dataset": "adult",
+  "computed_on": "train only",
+  "n_rows": 39032,
+  "positive_rate": 0.2394,
+  "numeric_columns": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "categorical_columns": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+  ],
+  "excluded_from_plots": [],
+  "missing_rate": {
+    "workclass": 0.0576,
+    "occupation": 0.0578,
+    "native-country": 0.0173
+  },
+  "numeric_describe": {
+    "age": {
+      "count": 39032.0,
+      "mean": 38.673,
+      "std": 13.753,
+      "min": 17.0,
+      "25%": 28.0,
+      "50%": 37.0,
+      "75%": 48.0,
+      "max": 90.0
+    },
+    "fnlwgt": {
+      "count": 39032.0,
+      "mean": 189665.9,
+      "std": 105917.049,
+      "min": 12285.0,
+      "25%": 117583.0,
+      "50%": 178100.0,
+      "75%": 237437.75,
+      "max": 1490400.0
+    },
+    "education-num": {
+      "count": 39032.0,
+      "mean": 10.083,
+      "std": 2.571,
+      "min": 1.0,
+      "25%": 9.0,
+      "50%": 10.0,
+      "75%": 12.0,
+      "max": 16.0
+    },
+    "capital-gain": {
+      "count": 39032.0,
+      "mean": 1086.389,
+      "std": 7478.279,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 99999.0
+    },
+    "capital-loss": {
+      "count": 39032.0,
+      "mean": 87.833,
+      "std": 403.649,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 4356.0
+    },
+    "hours-per-week": {
+      "count": 39032.0,
+      "mean": 40.418,
+      "std": 12.415,
+      "min": 1.0,
+      "25%": 40.0,
+      "50%": 40.0,
+      "75%": 45.0,
+      "max": 99.0
+    }
+  },
+  "numeric_correlation": {
+    "age": {
+      "age": 1.0,
+      "fnlwgt": -0.081,
+      "education-num": 0.026,
+      "capital-gain": 0.077,
+      "capital-loss": 0.056,
+      "hours-per-week": 0.065
+    },
+    "fnlwgt": {
+      "age": -0.081,
+      "fnlwgt": 1.0,
+      "education-num": -0.036,
+      "capital-gain": -0.005,
+      "capital-loss": -0.004,
+      "hours-per-week": -0.009
+    },
+    "education-num": {
+      "age": 0.026,
+      "fnlwgt": -0.036,
+      "education-num": 1.0,
+      "capital-gain": 0.127,
+      "capital-loss": 0.081,
+      "hours-per-week": 0.144
+    },
+    "capital-gain": {
+      "age": 0.077,
+      "fnlwgt": -0.005,
+      "education-num": 0.127,
+      "capital-gain": 1.0,
+      "capital-loss": -0.032,
+      "hours-per-week": 0.083
+    },
+    "capital-loss": {
+      "age": 0.056,
+      "fnlwgt": -0.004,
+      "education-num": 0.081,
+      "capital-gain": -0.032,
+      "capital-loss": 1.0,
+      "hours-per-week": 0.054
+    },
+    "hours-per-week": {
+      "age": 0.065,
+      "fnlwgt": -0.009,
+      "education-num": 0.144,
+      "capital-gain": 0.083,
+      "capital-loss": 0.054,
+      "hours-per-week": 1.0
+    }
+  },
+  "category_positive_rates": {
+    "workclass": {
+      "Private": {
+        "mean": 0.2183,
+        "size": 27037
+      },
+      "Self-emp-not-inc": {
+        "mean": 0.2829,
+        "size": 3096
+      },
+      "Local-gov": {
+        "mean": 0.2898,
+        "size": 2502
+      },
+      "(missing)": {
+        "mean": 0.0956,
+        "size": 2249
+      },
+      "State-gov": {
+        "mean": 0.2678,
+        "size": 1583
+      },
+      "Self-emp-inc": {
+        "mean": 0.548,
+        "size": 1374
+      },
+      "Federal-gov": {
+        "mean": 0.3849,
+        "size": 1164
+      },
+      "Without-pay": {
+        "mean": 0.1111,
+        "size": 18
+      },
+      "Never-worked": {
+        "mean": 0.0,
+        "size": 9
+      }
+    },
+    "education": {
+      "HS-grad": {
+        "mean": 0.1606,
+        "size": 12532
+      },
+      "Some-college": {
+        "mean": 0.1878,
+        "size": 8780
+      },
+      "Bachelors": {
+        "mean": 0.4121,
+        "size": 6428
+      },
+      "Masters": {
+        "mean": 0.5443,
+        "size": 2124
+      },
+      "Assoc-voc": {
+        "mean": 0.2502,
+        "size": 1615
+      },
+      "11th": {
+        "mean": 0.0517,
+        "size": 1450
+      },
+      "Assoc-acdm": {
+        "mean": 0.258,
+        "size": 1275
+      },
+      "10th": {
+        "mean": 0.0611,
+        "size": 1113
+      },
+      "7th-8th": {
+        "mean": 0.0661,
+        "size": 757
+      },
+      "Prof-school": {
+        "mean": 0.7419,
+        "size": 682
+      },
+      "9th": {
+        "mean": 0.0466,
+        "size": 622
+      },
+      "12th": {
+        "mean": 0.079,
+        "size": 519
+      }
+    },
+    "marital-status": {
+      "Married-civ-spouse": {
+        "mean": 0.4469,
+        "size": 17875
+      },
+      "Never-married": {
+        "mean": 0.0455,
+        "size": 12868
+      },
+      "Divorced": {
+        "mean": 0.1018,
+        "size": 5302
+      },
+      "Separated": {
+        "mean": 0.0639,
+        "size": 1237
+      },
+      "Widowed": {
+        "mean": 0.0798,
+        "size": 1228
+      },
+      "Married-spouse-absent": {
+        "mean": 0.0891,
+        "size": 494
+      },
+      "Married-AF-spouse": {
+        "mean": 0.3571,
+        "size": 28
+      }
+    },
+    "occupation": {
+      "Prof-specialty": {
+        "mean": 0.4487,
+        "size": 4957
+      },
+      "Craft-repair": {
+        "mean": 0.2261,
+        "size": 4875
+      },
+      "Exec-managerial": {
+        "mean": 0.4749,
+        "size": 4837
+      },
+      "Adm-clerical": {
+        "mean": 0.1374,
+        "size": 4492
+      },
+      "Sales": {
+        "mean": 0.274,
+        "size": 4423
+      },
+      "Other-service": {
+        "mean": 0.0409,
+        "size": 3909
+      },
+      "Machine-op-inspct": {
+        "mean": 0.1253,
+        "size": 2402
+      },
+      "(missing)": {
+        "mean": 0.0952,
+        "size": 2258
+      },
+      "Transport-moving": {
+        "mean": 0.2032,
+        "size": 1895
+      },
+      "Handlers-cleaners": {
+        "mean": 0.0652,
+        "size": 1656
+      },
+      "Farming-fishing": {
+        "mean": 0.1129,
+        "size": 1187
+      },
+      "Tech-support": {
+        "mean": 0.293,
+        "size": 1150
+      }
+    },
+    "relationship": {
+      "Husband": {
+        "mean": 0.4493,
+        "size": 15755
+      },
+      "Not-in-family": {
+        "mean": 0.1019,
+        "size": 10034
+      },
+      "Own-child": {
+        "mean": 0.0142,
+        "size": 6077
+      },
+      "Unmarried": {
+        "mean": 0.0603,
+        "size": 4094
+      },
+      "Wife": {
+        "mean": 0.4671,
+        "size": 1871
+      },
+      "Other-relative": {
+        "mean": 0.0316,
+        "size": 1201
+      }
+    },
+    "race": {
+      "White": {
+        "mean": 0.2543,
+        "size": 33430
+      },
+      "Black": {
+        "mean": 0.1181,
+        "size": 3684
+      },
+      "Asian-Pac-Islander": {
+        "mean": 0.266,
+        "size": 1222
+      },
+      "Amer-Indian-Eskimo": {
+        "mean": 0.1237,
+        "size": 372
+      },
+      "Other": {
+        "mean": 0.1204,
+        "size": 324
+      }
+    },
+    "sex": {
+      "Male": {
+        "mean": 0.3041,
+        "size": 26064
+      },
+      "Female": {
+        "mean": 0.1093,
+        "size": 12968
+      }
+    },
+    "native-country": {
+      "United-States": {
+        "mean": 0.2447,
+        "size": 35042
+      },
+      "Mexico": {
+        "mean": 0.0505,
+        "size": 752
+      },
+      "(missing)": {
+        "mean": 0.25,
+        "size": 676
+      },
+      "Philippines": {
+        "mean": 0.2936,
+        "size": 235
+      },
+      "Germany": {
+        "mean": 0.3032,
+        "size": 155
+      },
+      "Puerto-Rico": {
+        "mean": 0.0909,
+        "size": 143
+      },
+      "Canada": {
+        "mean": 0.3333,
+        "size": 141
+      },
+      "El-Salvador": {
+        "mean": 0.0698,
+        "size": 129
+      },
+      "India": {
+        "mean": 0.392,
+        "size": 125
+      },
+      "Cuba": {
+        "mean": 0.2432,
+        "size": 111
+      },
+      "China": {
+        "mean": 0.2913,
+        "size": 103
+      },
+      "England": {
+        "mean": 0.3627,
+        "size": 102
+      }
+    }
+  },
+  "figures": [
+    "categorical_target_rate.png",
+    "missingness.png",
+    "numeric_by_class.png"
+  ]
+}

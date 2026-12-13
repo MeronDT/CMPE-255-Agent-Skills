@@ -1,0 +1,16 @@
+dataset: titanic
+drop_columns:            # copied verbatim from runs/titanic/agent_notes/02_leakage_adversary.md (drop table)
+  - {column: boat, reason: "Post-outcome: lifeboat assigned during the sinking (probe stop, single_feature_auc 0.9718)."}
+  - {column: body, reason: "Post-outcome: body ID assigned after death (probe stop, outcome-only field, 0.0% positive)."}
+  - {column: name, reason: "Unique identifier; use title_from_name only; surname would leak family labels across the split."}
+  - {column: ticket, reason: "Group key; 42% of test rows share a ticket with train; no row-wise derivation."}
+  - {column: cabin, reason: "Recorded largely after the fact; signal is almost all missingness (0.6312 of 0.6358); family key. No deck/cabin_known."}
+  - {column: home.dest, reason: "Compiled after the fact from biographical sources; coverage likely outcome-dependent; family key."}
+numeric_features: [pclass, age, sibsp, parch]
+categorical_features: [sex, embarked]
+engineered_features: [title_from_name, is_alone, log_fare]   # registry names only; family_size omitted (= sibsp + parch + 1)
+leakage_overrides: []
+# modeling part (modeler, pre-registered before select; see agent_notes/05_modeler.md)
+primary_metric: roc_auc          # fixed in agent_notes/01_data_steward.md
+threshold_strategy: fixed_0.5    # no cost ratio given; F1 is not the stated objective
+candidate_models: [random_forest, hist_gb]   # dummy_prior + logreg added automatically

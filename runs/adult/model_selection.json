@@ -1,0 +1,72 @@
+{
+  "dataset": "adult",
+  "primary_metric": "roc_auc",
+  "cv": "RepeatedStratifiedKFold(n_splits=5, n_repeats=3) on train only",
+  "models_compared": [
+    "dummy_prior",
+    "logreg",
+    "random_forest",
+    "hist_gb"
+  ],
+  "selection_rule": "one-standard-error rule on the primary metric; baselines always included",
+  "rule_detail": {
+    "best_by_mean": "hist_gb",
+    "one_se_bar": 0.8925,
+    "eligible": [
+      "hist_gb"
+    ],
+    "chosen": "hist_gb"
+  },
+  "chosen_model": "hist_gb",
+  "threshold": 0.34,
+  "threshold_source": "train out-of-fold predictions (max F1)",
+  "ablation_engineered_features": null,
+  "decisions_sha256": "4673ba989237e080b0d75f82f97b3e43d6bfcf08c26867393a52a54af51e27b5",
+  "warnings": [],
+  "cv_means": {
+    "dummy_prior": {
+      "accuracy": 0.7606,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.2394,
+      "neg_brier_score": -0.1821,
+      "neg_log_loss": -0.5504
+    },
+    "logreg": {
+      "accuracy": 0.8343,
+      "balanced_accuracy": 0.7379,
+      "precision": 0.693,
+      "recall": 0.5531,
+      "f1": 0.6151,
+      "roc_auc": 0.885,
+      "average_precision": 0.6894,
+      "neg_brier_score": -0.1136,
+      "neg_log_loss": -0.3526
+    },
+    "random_forest": {
+      "accuracy": 0.8399,
+      "balanced_accuracy": 0.7409,
+      "precision": 0.7149,
+      "recall": 0.551,
+      "f1": 0.6223,
+      "roc_auc": 0.8915,
+      "average_precision": 0.7134,
+      "neg_brier_score": -0.1108,
+      "neg_log_loss": -0.3446
+    },
+    "hist_gb": {
+      "accuracy": 0.8416,
+      "balanced_accuracy": 0.7545,
+      "precision": 0.7023,
+      "recall": 0.5875,
+      "f1": 0.6397,
+      "roc_auc": 0.8935,
+      "average_precision": 0.7178,
+      "neg_brier_score": -0.1094,
+      "neg_log_loss": -0.3402
+    }
+  }
+}

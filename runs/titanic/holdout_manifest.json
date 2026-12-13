@@ -1,0 +1,23 @@
+{
+  "dataset": "titanic",
+  "seed": 255,
+  "test_size": 0.2,
+  "stratified_on": "survived",
+  "split_strategy": "stratified group split on 'ticket' (StratifiedGroupKFold, k=5)",
+  "split_group": "ticket",
+  "n_raw_rows": 1309,
+  "n_exact_duplicates_dropped": 0,
+  "n_train": 1047,
+  "n_test": 262,
+  "positive_rate_train": 0.382,
+  "positive_rate_test": 0.3817,
+  "test_rows_with_feature_twin_in_train": 0,
+  "group_overlap_fraction": {
+    "ticket": 0.0
+  },
+  "raw_sha256": "e1a88eecfbb7c0fd5f33269d9b9982362b7f891e8739a691ad435f63cbc4ee06",
+  "train_sha256": "44842bdcec857ee06f78d5fd61901c3d40bc2c94a0eb3154c923408fc3c09078",
+  "test_sha256": "72403aabf03c9f986ac1bc9454b0640a593bda46a73f918a92c94524ba9d7056",
+  "relocked": false,
+  "forced_new_split": false
+}

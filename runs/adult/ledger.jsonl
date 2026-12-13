@@ -1,0 +1,9 @@
+{"time": "2026-12-11T04:48:55+00:00", "stage": "lock", "test_sha256": "9730318242956079fccbf598241698e32900edc548f45d25b0f6ed5686ac2b35", "forced_new_split": false}
+{"time": "2026-12-11T04:49:52+00:00", "stage": "probe", "must_drop": [], "needs_judgment": []}
+{"time": "2026-12-11T04:51:53+00:00", "stage": "eda", "n_rows": 39032}
+{"time": "2026-12-11T04:57:35+00:00", "stage": "select", "chosen": "hist_gb", "selection_sha256": "75d95303930cf2a9d6a7bda9c0ace9d1b1a763625fb29de88756ea1473ada096"}
+{"time": "2026-12-11T05:03:25+00:00", "stage": "evaluate", "test_sha256": "9730318242956079fccbf598241698e32900edc548f45d25b0f6ed5686ac2b35", "selection_sha256": "75d95303930cf2a9d6a7bda9c0ace9d1b1a763625fb29de88756ea1473ada096", "chosen": "hist_gb", "primary": "roc_auc", "holdout_score": 0.8953}
+{"time": "2026-12-13T17:30:31+00:00", "stage": "audit", "verdict": "go", "failed": ["A19"]}
+{"time": "2026-12-13T17:32:24+00:00", "stage": "audit", "verdict": "go", "failed": ["A19"]}
+{"time": "2026-12-13T17:46:52+00:00", "stage": "audit", "verdict": "go", "failed": ["A11b", "A19"]}
+{"time": "2026-12-13T17:48:29+00:00", "stage": "audit", "verdict": "go", "failed": ["A11b", "A19"]}

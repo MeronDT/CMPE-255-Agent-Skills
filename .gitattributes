@@ -1,0 +1,6 @@
+# Data files are hashed (sealed test set): never convert their line endings.
+*.csv -text
+*.pkl binary
+*.png binary
+# Shell scripts must keep LF to run on macOS/Linux.
+*.sh text eol=lf

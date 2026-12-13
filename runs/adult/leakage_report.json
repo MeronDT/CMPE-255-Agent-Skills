@@ -1,0 +1,164 @@
+{
+  "dataset": "adult",
+  "rows_probed": 39032,
+  "probed_on": "train only",
+  "thresholds": {
+    "stop_auc": 0.9,
+    "review_auc": 0.8
+  },
+  "columns": [
+    {
+      "column": "age",
+      "kind": "numeric",
+      "n_unique": 74,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.7003,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "workclass",
+      "kind": "categorical/text",
+      "n_unique": 8,
+      "missing_rate": 0.0576,
+      "single_feature_auc": 0.5834,
+      "missingness_auc": 0.5228,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "fnlwgt",
+      "kind": "numeric",
+      "n_unique": 24636,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.5182,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "education",
+      "kind": "categorical/text",
+      "n_unique": 16,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.7148,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "education-num",
+      "kind": "numeric",
+      "n_unique": 16,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.7094,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "marital-status",
+      "kind": "categorical/text",
+      "n_unique": 7,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.7709,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "occupation",
+      "kind": "categorical/text",
+      "n_unique": 14,
+      "missing_rate": 0.0578,
+      "single_feature_auc": 0.729,
+      "missingness_auc": 0.5229,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "relationship",
+      "kind": "categorical/text",
+      "n_unique": 6,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.7803,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "race",
+      "kind": "categorical/text",
+      "n_unique": 5,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.5362,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "sex",
+      "kind": "categorical/text",
+      "n_unique": 2,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.6187,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "capital-gain",
+      "kind": "numeric",
+      "n_unique": 123,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.6027,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "capital-loss",
+      "kind": "numeric",
+      "n_unique": 95,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.5501,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "hours-per-week",
+      "kind": "numeric",
+      "n_unique": 95,
+      "missing_rate": 0.0,
+      "single_feature_auc": 0.6718,
+      "missingness_auc": null,
+      "flags": [],
+      "severity": "ok"
+    },
+    {
+      "column": "native-country",
+      "kind": "categorical/text",
+      "n_unique": 41,
+      "missing_rate": 0.0173,
+      "single_feature_auc": 0.526,
+      "missingness_auc": 0.5005,
+      "flags": [],
+      "severity": "ok"
+    }
+  ],
+  "must_drop": [],
+  "needs_judgment": [],
+  "redundant_pairs": [
+    [
+      "education",
+      "education-num"
+    ]
+  ],
+  "split_findings": [
+    "52 exact duplicate rows were removed before splitting.",
+    "2 test rows have an identical-feature twin in train; expect a small optimistic bias on those rows."
+  ],
+  "decision": "go"
+}

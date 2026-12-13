@@ -1,0 +1,4 @@
+{"time": "2026-12-11T04:20:31+00:00", "stage": "lock", "test_sha256": "8141c072dc61515472240e54f1c90cf79f8f697290391d54eb5321acb89deaf9", "forced_new_split": false}
+{"time": "2026-12-11T04:22:58+00:00", "stage": "probe", "must_drop": ["boat", "body"], "needs_judgment": ["name", "ticket"]}
+{"time": "2026-12-11T04:25:04+00:00", "stage": "eda", "n_rows": 1047}
+{"time": "2026-12-11T04:36:23+00:00", "stage": "select", "chosen": "logreg", "selection_sha256": "432718d9e57484a8794a4cee54c3dbfc66cf0597e6defde9712f97d5f25c0051"}

@@ -1,0 +1,156 @@
+{
+  "dataset": "titanic",
+  "computed_on": "train only",
+  "n_rows": 1047,
+  "positive_rate": 0.382,
+  "numeric_columns": [
+    "pclass",
+    "age",
+    "sibsp",
+    "parch",
+    "fare"
+  ],
+  "categorical_columns": [
+    "sex",
+    "embarked"
+  ],
+  "excluded_from_plots": [
+    "boat",
+    "body",
+    "name",
+    "ticket"
+  ],
+  "missing_rate": {
+    "age": 0.2082,
+    "fare": 0.001,
+    "cabin": 0.7689,
+    "embarked": 0.0019,
+    "boat": 0.6304,
+    "body": 0.9045,
+    "home.dest": 0.426
+  },
+  "numeric_describe": {
+    "pclass": {
+      "count": 1047.0,
+      "mean": 2.283,
+      "std": 0.84,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0
+    },
+    "age": {
+      "count": 829.0,
+      "mean": 30.255,
+      "std": 14.442,
+      "min": 0.333,
+      "25%": 21.0,
+      "50%": 28.0,
+      "75%": 39.0,
+      "max": 80.0
+    },
+    "sibsp": {
+      "count": 1047.0,
+      "mean": 0.515,
+      "std": 1.079,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 8.0
+    },
+    "parch": {
+      "count": 1047.0,
+      "mean": 0.405,
+      "std": 0.901,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 9.0
+    },
+    "fare": {
+      "count": 1046.0,
+      "mean": 34.837,
+      "std": 55.561,
+      "min": 0.0,
+      "25%": 7.896,
+      "50%": 14.454,
+      "75%": 31.388,
+      "max": 512.329
+    }
+  },
+  "numeric_correlation": {
+    "pclass": {
+      "pclass": 1.0,
+      "age": -0.398,
+      "sibsp": 0.068,
+      "parch": 0.019,
+      "fare": -0.561
+    },
+    "age": {
+      "pclass": -0.398,
+      "age": 1.0,
+      "sibsp": -0.232,
+      "parch": -0.154,
+      "fare": 0.17
+    },
+    "sibsp": {
+      "pclass": 0.068,
+      "age": -0.232,
+      "sibsp": 1.0,
+      "parch": 0.387,
+      "fare": 0.156
+    },
+    "parch": {
+      "pclass": 0.019,
+      "age": -0.154,
+      "sibsp": 0.387,
+      "parch": 1.0,
+      "fare": 0.224
+    },
+    "fare": {
+      "pclass": -0.561,
+      "age": 0.17,
+      "sibsp": 0.156,
+      "parch": 0.224,
+      "fare": 1.0
+    }
+  },
+  "category_positive_rates": {
+    "sex": {
+      "male": {
+        "mean": 0.1854,
+        "size": 669
+      },
+      "female": {
+        "mean": 0.7302,
+        "size": 378
+      }
+    },
+    "embarked": {
+      "S": {
+        "mean": 0.3236,
+        "size": 720
+      },
+      "C": {
+        "mean": 0.5619,
+        "size": 226
+      },
+      "Q": {
+        "mean": 0.3838,
+        "size": 99
+      },
+      "(missing)": {
+        "mean": 1.0,
+        "size": 2
+      }
+    }
+  },
+  "figures": [
+    "categorical_target_rate.png",
+    "missingness.png",
+    "numeric_by_class.png"
+  ]
+}

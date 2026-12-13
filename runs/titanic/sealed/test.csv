@@ -1,0 +1,263 @@
+pclass,survived,name,sex,age,sibsp,parch,ticket,fare,cabin,embarked,boat,body,home.dest
+1,1,"Anderson, Mr. Harry",male,48.0,0,0,19952,26.55,E12,S,3,,"New York, NY"
+1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",female,53.0,2,0,11769,51.4792,C101,S,D,,"Bayside, Queens, NY"
+1,0,"Birnbaum, Mr. Jakob",male,25.0,0,0,13905,26.0,,C,,148.0,"San Francisco, CA"
+1,1,"Bishop, Mr. Dickinson H",male,25.0,1,0,11967,91.0792,B49,C,7,,"Dowagiac, MI"
+1,1,"Bishop, Mrs. Dickinson H (Helen Walton)",female,19.0,1,0,11967,91.0792,B49,C,7,,"Dowagiac, MI"
+1,1,"Blank, Mr. Henry",male,40.0,0,0,112277,31.0,A31,C,7,,"Glen Ridge, NJ"
+1,1,"Bonnell, Miss. Caroline",female,30.0,0,0,36928,164.8667,C7,S,8,,"Youngstown, OH"
+1,1,"Bonnell, Miss. Elizabeth",female,58.0,0,0,113783,26.55,C103,S,8,,"Birkdale, England Cleveland, Ohio"
+1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",female,44.0,0,0,PC 17610,27.7208,B4,C,6,,"Denver, CO"
+1,1,"Brown, Mrs. John Murray (Caroline Lane Lamson)",female,59.0,2,0,11769,51.4792,C101,S,D,,"Belmont, MA"
+1,1,"Calderhead, Mr. Edward Pennington",male,42.0,0,0,PC 17476,26.2875,E24,S,5,,"New York, NY"
+1,0,"Case, Mr. Howard Brown",male,49.0,0,0,19924,26.0,,S,,,"Ascot, Berkshire / Rochester, NY"
+1,1,"Cassebeer, Mrs. Henry Arthur Jr (Eleanor Genevieve Fosdick)",female,,0,0,17770,27.7208,,C,5,,"New York, NY"
+1,0,"Chaffee, Mr. Herbert Fuller",male,46.0,1,0,W.E.P. 5734,61.175,E31,S,,,"Amenia, ND"
+1,1,"Chaffee, Mrs. Herbert Fuller (Carrie Constance Toogood)",female,47.0,1,0,W.E.P. 5734,61.175,E31,S,4,,"Amenia, ND"
+1,1,"Cherry, Miss. Gladys",female,30.0,0,0,110152,86.5,B77,S,8,,"London, England"
+1,0,"Colley, Mr. Edward Pomeroy",male,47.0,0,0,5727,25.5875,E58,S,,,"Victoria, BC"
+1,0,"Cumings, Mr. John Bradley",male,39.0,1,0,PC 17599,71.2833,C85,C,,,"New York, NY"
+1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",female,38.0,1,0,PC 17599,71.2833,C85,C,4,,"New York, NY"
+1,0,"Davidson, Mr. Thornton",male,31.0,1,0,F.C. 12750,52.0,B71,S,,,"Montreal, PQ"
+1,1,"Davidson, Mrs. Thornton (Orian Hays)",female,27.0,1,2,F.C. 12750,52.0,B71,S,3,,"Montreal, PQ"
+1,1,"Flegenheim, Mrs. Alfred (Antoinette)",female,,0,0,PC 17598,31.6833,,S,7,,"New York, NY"
+1,1,"Fleming, Miss. Margaret",female,,0,0,17421,110.8833,,C,4,,
+1,0,"Foreman, Mr. Benjamin Laventall",male,30.0,0,0,113051,27.75,C111,C,,,"New York, NY"
+1,0,"Franklin, Mr. Thomas Parham",male,,0,0,113778,26.55,D34,S,,,"Westcliff-on-Sea, Essex"
+1,0,"Gee, Mr. Arthur H",male,47.0,0,0,111320,38.5,E63,S,,275.0,"St Anne's-on-Sea, Lancashire"
+1,0,"Harrison, Mr. William",male,40.0,0,0,112059,0.0,B94,S,,110.0,
+1,1,"Hawksford, Mr. Walter James",male,,0,0,16988,30.0,D45,S,3,,"Kingston, Surrey"
+1,0,"Hoyt, Mr. William Fisher",male,,0,0,PC 17600,30.6958,,C,14,,"New York, NY"
+1,0,"Julian, Mr. Henry Forbes",male,50.0,0,0,113044,26.0,E60,S,,,London
+1,0,"Klaber, Mr. Herman",male,,0,0,113028,26.55,C124,S,,,"Portland, OR"
+1,1,"Lurette, Miss. Elise",female,58.0,0,0,PC 17569,146.5208,B80,C,,,
+1,0,"Maguire, Mr. John Edward",male,30.0,0,0,110469,26.0,C106,S,,,"Brockton, MA"
+1,1,"Maioni, Miss. Roberta",female,16.0,0,0,110152,86.5,B79,S,8,,
+1,1,"Newell, Miss. Madeleine",female,31.0,1,0,35273,113.275,D36,C,6,,"Lexington, MA"
+1,1,"Newell, Miss. Marjorie",female,23.0,1,0,35273,113.275,D36,C,6,,"Lexington, MA"
+1,0,"Newell, Mr. Arthur Webster",male,58.0,0,2,35273,113.275,D48,C,,122.0,"Lexington, MA"
+1,1,"Ostby, Miss. Helene Ragnhild",female,22.0,0,1,113509,61.9792,B36,C,5,,"Providence, RI"
+1,0,"Ostby, Mr. Engelhart Cornelius",male,65.0,0,1,113509,61.9792,B30,C,,234.0,"Providence, RI"
+1,0,"Pears, Mr. Thomas Clinton",male,29.0,1,0,113776,66.6,C2,S,,,"Isleworth, England"
+1,1,"Pears, Mrs. Thomas (Edith Wearne)",female,22.0,1,0,113776,66.6,C2,S,8,,"Isleworth, England"
+1,1,"Peuchen, Major. Arthur Godfrey",male,52.0,0,0,113786,30.5,C104,S,6,,"Toronto, ON"
+1,1,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",female,33.0,0,0,110152,86.5,B77,S,8,,"London  Vancouver, BC"
+1,0,"Smith, Mr. James Clinch",male,56.0,0,0,17764,30.6958,A7,C,,,"St James, Long Island, NY"
+1,0,"Smith, Mr. Lucien Philip",male,24.0,1,0,13695,60.0,C31,S,,,"Huntington, WV"
+1,1,"Smith, Mrs. Lucien Philip (Mary Eloise Hughes)",female,18.0,1,0,13695,60.0,C31,S,6,,"Huntington, WV"
+1,0,"Spencer, Mr. William Augustus",male,57.0,1,0,PC 17569,146.5208,B78,C,,,"Paris, France"
+1,1,"Spencer, Mrs. William Augustus (Marie Eugenie)",female,,1,0,PC 17569,146.5208,B78,C,6,,"Paris, France"
+1,1,"Stahelin-Maeglin, Dr. Max",male,32.0,0,0,13214,30.5,B50,C,3,,"Basel, Switzerland"
+1,0,"Stead, Mr. William Thomas",male,62.0,0,0,113514,26.55,C87,S,,,"Wimbledon Park, London / Hayling Island, Hants"
+1,0,"Stewart, Mr. Albert A",male,,0,0,PC 17605,27.7208,,C,,,"Gallipolis, Ohio / ? Paris / New York"
+1,0,"Thayer, Mr. John Borland",male,49.0,1,1,17421,110.8833,C68,C,,,"Haverford, PA"
+1,1,"Thayer, Mr. John Borland Jr",male,17.0,0,2,17421,110.8833,C70,C,B,,"Haverford, PA"
+1,1,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",female,39.0,1,1,17421,110.8833,C68,C,4,,"Haverford, PA"
+1,0,"Weir, Col. John",male,60.0,0,0,113800,26.55,,S,,,"England Salt Lake City, Utah"
+1,1,"Wick, Miss. Mary Natalie",female,31.0,0,2,36928,164.8667,C7,S,8,,"Youngstown, OH"
+1,0,"Wick, Mr. George Dennick",male,57.0,1,1,36928,164.8667,,S,,,"Youngstown, OH"
+1,1,"Wick, Mrs. George Dennick (Mary Hitchcock)",female,45.0,1,1,36928,164.8667,,S,8,,"Youngstown, OH"
+1,1,"Willard, Miss. Constance",female,21.0,0,0,113795,26.55,,S,8 10,,"Duluth, MN"
+1,0,"Williams-Lambert, Mr. Fletcher Fellows",male,,0,0,113510,35.0,C128,S,,,"London, England"
+2,0,"Aldworth, Mr. Charles Augustus",male,30.0,0,0,248744,13.0,,S,,,"Bryn Mawr, PA, USA"
+2,0,"Berriman, Mr. William John",male,23.0,0,0,28425,13.0,,S,,,"St Ives, Cornwall / Calumet, MI"
+2,0,"Botsford, Mr. William Hull",male,26.0,0,0,237670,13.0,,S,,,"Elmira, NY / Orange, NJ"
+2,1,"Brown, Miss. Edith Eileen",female,15.0,0,2,29750,39.0,,S,14,,"Cape Town, South Africa / Seattle, WA"
+2,0,"Brown, Mr. Thomas William Solomon",male,60.0,1,1,29750,39.0,,S,,,"Cape Town, South Africa / Seattle, WA"
+2,1,"Brown, Mrs. Thomas William Solomon (Elizabeth Catherine Ford)",female,40.0,1,1,29750,39.0,,S,14,,"Cape Town, South Africa / Seattle, WA"
+2,0,"Campbell, Mr. William",male,,0,0,239853,0.0,,S,,,Belfast
+2,0,"Carbines, Mr. William",male,19.0,0,0,28424,13.0,,S,,18.0,"St Ives, Cornwall / Calumet, MI"
+2,0,"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",female,44.0,1,0,244252,26.0,,S,,,London
+2,0,"Carter, Rev. Ernest Courtenay",male,54.0,1,0,244252,26.0,,S,,,London
+2,0,"Clarke, Mr. Charles Valentine",male,29.0,1,0,2003,26.0,,S,,,"England / San Francisco, CA"
+2,1,"Clarke, Mrs. Charles V (Ada Maria Winfield)",female,28.0,1,0,2003,26.0,,S,14,,"England / San Francisco, CA"
+2,1,"Collyer, Miss. Marjorie 'Lottie'",female,8.0,0,2,C.A. 31921,26.25,,S,14,,"Bishopstoke, Hants / Fayette Valley, ID"
+2,0,"Collyer, Mr. Harvey",male,31.0,1,1,C.A. 31921,26.25,,S,,,"Bishopstoke, Hants / Fayette Valley, ID"
+2,1,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",female,31.0,1,1,C.A. 31921,26.25,,S,14,,"Bishopstoke, Hants / Fayette Valley, ID"
+2,0,"Corbett, Mrs. Walter H (Irene Colvin)",female,30.0,0,0,237249,13.0,,S,,,"Provo, UT"
+2,0,"Corey, Mrs. Percy C (Mary Phyllis Elizabeth Miller)",female,,0,0,F.C.C. 13534,21.0,,S,,,"Upper Burma, India Pittsburgh, PA"
+2,0,"Cunningham, Mr. Alfred Fleming",male,,0,0,239853,0.0,,S,,,Belfast
+2,1,"Davies, Master. John Morgan Jr",male,8.0,1,1,C.A. 33112,36.75,,S,14,,"St Ives, Cornwall / Hancock, MI"
+2,1,"Davies, Mrs. John Morgan (Elizabeth Agnes Mary White)",female,48.0,0,2,C.A. 33112,36.75,,S,14,,"St Ives, Cornwall / Hancock, MI"
+2,0,"de Brito, Mr. Jose Joaquim",male,32.0,0,0,244360,13.0,,S,,,"Portugal / Sau Paulo, Brazil"
+2,0,"Fillbrook, Mr. Joseph Charles",male,18.0,0,0,C.A. 15185,10.5,,S,,,"Cornwall / Houghton, MI"
+2,0,"Fox, Mr. Stanley Hubert",male,36.0,0,0,229236,13.0,,S,,236.0,"Rochester, NY"
+2,1,"Garside, Miss. Ethel",female,34.0,0,0,243880,13.0,,S,12,,"Brooklyn, NY"
+2,0,"Giles, Mr. Edgar",male,21.0,1,0,28133,11.5,,S,,,"Cornwall / Camden, NJ"
+2,0,"Kantor, Mr. Sinai",male,34.0,1,0,244367,26.0,,S,,283.0,"Moscow / Bronx, NY"
+2,1,"Kantor, Mrs. Sinai (Miriam Sternin)",female,24.0,1,0,244367,26.0,,S,12,,"Moscow / Bronx, NY"
+2,0,"Karnes, Mrs. J Frank (Claire Bennett)",female,22.0,0,0,F.C.C. 13534,21.0,,S,,,"India / Pittsburgh, PA"
+2,1,"Kelly, Mrs. Florence 'Fannie'",female,45.0,0,0,223596,13.5,,S,9,,"London / New York, NY"
+2,0,"Lahtinen, Mrs. William (Anna Sylfven)",female,26.0,1,1,250651,26.0,,S,,,"Minneapolis, MN"
+2,0,"Lahtinen, Rev. William",male,30.0,1,1,250651,26.0,,S,,,"Minneapolis, MN"
+2,0,"Meyer, Mr. August",male,39.0,0,0,248723,13.0,,S,,,"Harrow-on-the-Hill, Middlesex"
+2,0,"Morley, Mr. Henry Samuel ('Mr Henry Marshall')",male,39.0,0,0,250655,26.0,,S,,,
+2,0,"Nicholls, Mr. Joseph Charles",male,19.0,1,1,C.A. 33112,36.75,,S,,101.0,"Cornwall / Hancock, MI"
+2,1,"Oxenham, Mr. Percy Thomas",male,22.0,0,0,W./C. 14260,10.5,,S,13,,"Pondersend, England / New Durham, NJ"
+2,0,"Parkes, Mr. Francis 'Frank'",male,,0,0,239853,0.0,,S,,,Belfast
+2,0,"Pernot, Mr. Rene",male,,0,0,SC/PARIS 2131,15.05,,C,,,
+2,1,"Phillips, Miss. Alice Frances Louisa",female,21.0,0,1,S.O./P.P. 2,21.0,,S,12,,"Ilfracombe, Devon"
+2,1,"Phillips, Miss. Kate Florence ('Mrs Kate Louise Phillips Marshall')",female,19.0,0,0,250655,26.0,,S,11,,"Worcester, England"
+2,0,"Phillips, Mr. Escott Robert",male,43.0,0,1,S.O./P.P. 2,21.0,,S,,,"Ilfracombe, Devon"
+2,0,"Reeves, Mr. David",male,36.0,0,0,C.A. 17248,10.5,,S,,,"Brighton, Sussex"
+2,1,"Reynaldo, Ms. Encarnacion",female,28.0,0,0,230434,13.0,,S,9,,Spain
+2,1,"Richards, Master. George Sibley",male,0.8333,1,1,29106,18.75,,S,4,,"Cornwall / Akron, OH"
+2,1,"Richards, Master. William Rowe",male,3.0,1,1,29106,18.75,,S,4,,"Cornwall / Akron, OH"
+2,1,"Richards, Mrs. Sidney (Emily Hocking)",female,24.0,2,3,29106,18.75,,S,4,,"Cornwall / Akron, OH"
+2,1,"Rugg, Miss. Emily",female,21.0,0,0,C.A. 31026,10.5,,S,12,,"Guernsey / Wilmington, DE"
+2,1,"Sincock, Miss. Maude",female,20.0,0,0,C.A. 33112,36.75,,S,11,,"Cornwall / Hancock, MI"
+2,1,"Sinkkonen, Miss. Anna",female,30.0,0,0,250648,13.0,,S,10,,"Finland / Washington, DC"
+2,0,"Sjostedt, Mr. Ernst Adolf",male,59.0,0,0,237442,13.5,,S,,,"Sault St Marie, ON"
+2,0,"Weisz, Mr. Leopold",male,27.0,1,0,228414,26.0,,S,,293.0,"Bromsgrove, England / Montreal, PQ"
+2,1,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",female,29.0,1,0,228414,26.0,,S,10,,"Bromsgrove, England / Montreal, PQ"
+2,1,"Wright, Miss. Marion",female,26.0,0,0,220844,13.5,,S,9,,"Yoevil, England / Cottage Grove, OR"
+3,0,"Abbott, Master. Eugene Joseph",male,13.0,0,2,C.A. 2673,20.25,,S,,,"East Providence, RI"
+3,0,"Abbott, Mr. Rossmore Edward",male,16.0,1,1,C.A. 2673,20.25,,S,,190.0,"East Providence, RI"
+3,1,"Abbott, Mrs. Stanton (Rosa Hunt)",female,35.0,1,1,C.A. 2673,20.25,,S,A,,"East Providence, RI"
+3,1,"Abelseth, Miss. Karen Marie",female,16.0,0,0,348125,7.65,,S,16,,"Norway Los Angeles, CA"
+3,0,"Ali, Mr. Ahmed",male,24.0,0,0,SOTON/O.Q. 3101311,7.05,,S,,,
+3,0,"Allum, Mr. Owen George",male,18.0,0,0,2223,8.3,,S,,259.0,"Windsor, England New York, NY"
+3,1,"Andersen-Jensen, Miss. Carla Christine Nielsine",female,19.0,1,0,350046,7.8542,,S,16,,
+3,0,"Asim, Mr. Adola",male,35.0,0,0,SOTON/O.Q. 3101310,7.05,,S,,,
+3,0,"Betros, Mr. Tannous",male,20.0,0,0,2648,4.0125,,C,,,Syria
+3,1,"Bing, Mr. Lee",male,32.0,0,0,1601,56.4958,,S,C,,"Hong Kong New York, NY"
+3,0,"Boulos, Mr. Hanna",male,,0,0,2664,7.225,,C,,,Syria
+3,0,"Braf, Miss. Elin Ester Maria",female,20.0,0,0,347471,7.8542,,S,,,"Medeltorp, Sweden Chicago, IL"
+3,0,"Brobeck, Mr. Karl Rudolf",male,22.0,0,0,350045,7.7958,,S,,,"Sweden Worcester, MA"
+3,0,"Burns, Miss. Mary Delia",female,18.0,0,0,330963,7.8792,,Q,,,"Co Sligo, Ireland New York, NY"
+3,0,"Cacic, Mr. Luka",male,38.0,0,0,315089,8.6625,,S,,,Croatia
+3,0,"Carlsson, Mr. August Sigfrid",male,28.0,0,0,350042,7.7958,,S,,,"Dagsas, Sweden Fower, MN"
+3,1,"Carr, Miss. Helen 'Ellen'",female,16.0,0,0,367231,7.75,,Q,16,,"Co Longford, Ireland New York, NY"
+3,0,"Celotti, Mr. Francesco",male,24.0,0,0,343275,8.05,,S,,,London
+3,1,"Chip, Mr. Chang",male,32.0,0,0,1601,56.4958,,S,C,,"Hong Kong New York, NY"
+3,0,"Connors, Mr. Patrick",male,70.5,0,0,370369,7.75,,Q,,171.0,
+3,0,"Cor, Mr. Liudevit",male,19.0,0,0,349231,7.8958,,S,,,Austria
+3,0,"Corn, Mr. Harry",male,30.0,0,0,SOTON/OQ 392090,8.05,,S,,,London
+3,0,"Crease, Mr. Ernest James",male,19.0,0,0,S.P. 3464,8.1583,,S,,,"Bristol, England Cleveland, OH"
+3,1,"Daly, Mr. Eugene Patrick",male,29.0,0,0,382651,7.75,,Q,13 15 B,,"Co Athlone, Ireland New York, NY"
+3,0,"Davies, Mr. Alfred J",male,24.0,2,0,A/4 48871,24.15,,S,,,"West Bromwich, England Pontiac, MI"
+3,0,"Davies, Mr. John Samuel",male,21.0,2,0,A/4 48871,24.15,,S,,,"West Bromwich, England Pontiac, MI"
+3,1,"de Mulder, Mr. Theodore",male,30.0,0,0,345774,9.5,,S,11,,"Belgium Detroit, MI"
+3,1,"Dean, Master. Bertram Vere",male,1.0,1,2,C.A. 2315,20.575,,S,10,,"Devon, England Wichita, KS"
+3,1,"Dean, Miss. Elizabeth Gladys 'Millvina'",female,0.1667,1,2,C.A. 2315,20.575,,S,10,,"Devon, England Wichita, KS"
+3,0,"Dean, Mr. Bertram Frank",male,26.0,1,2,C.A. 2315,20.575,,S,,,"Devon, England Wichita, KS"
+3,1,"Dean, Mrs. Bertram (Eva Georgetta Light)",female,33.0,1,2,C.A. 2315,20.575,,S,10,,"Devon, England Wichita, KS"
+3,0,"Denkoff, Mr. Mitto",male,,0,0,349225,7.8958,,S,,,"Bulgaria Coon Rapids, IA"
+3,0,"Dimic, Mr. Jovan",male,42.0,0,0,315088,8.6625,,S,,,
+3,0,"Doharr, Mr. Tannous",male,,0,0,2686,7.2292,,C,,,
+3,1,"Dorking, Mr. Edward Arthur",male,19.0,0,0,A/5. 10482,8.05,,S,B,,"England Oglesby, IL"
+3,1,"Dowdell, Miss. Elizabeth",female,30.0,0,0,364516,12.475,,S,13,,"Union Hill, NJ"
+3,0,"Doyle, Miss. Elizabeth",female,24.0,0,0,368702,7.75,,Q,,,"Ireland New York, NY"
+3,0,"Elsbury, Mr. William James",male,47.0,0,0,A/5 3902,7.25,,S,,,"Illinois, USA"
+3,1,"Emanuel, Miss. Virginia Ethel",female,5.0,0,0,364516,12.475,,S,13,,"New York, NY"
+3,0,"Foley, Mr. William",male,,0,0,365235,7.75,,Q,,,Ireland
+3,1,"Foo, Mr. Choong",male,,0,0,1601,56.4958,,S,13,,"Hong Kong New York, NY"
+3,0,"Gallagher, Mr. Martin",male,25.0,0,0,36864,7.7417,,Q,,,"New York, NY"
+3,0,"Garfirth, Mr. John",male,,0,0,358585,14.5,,S,,,
+3,0,"Green, Mr. George Henry",male,51.0,0,0,21440,8.05,,S,,,"Dorking, Surrey, England"
+3,0,"Hansen, Mr. Henrik Juul",male,26.0,1,0,350025,7.8542,,S,,,
+3,1,"Hee, Mr. Ling",male,,0,0,1601,56.4958,,S,C,,
+3,0,"Hegarty, Miss. Hanora 'Nora'",female,18.0,0,0,365226,6.75,,Q,,,
+3,0,"Horgan, Mr. John",male,,0,0,370377,7.75,,Q,,,
+3,0,"Ilmakangas, Miss. Pieta Sofia",female,25.0,1,0,STON/O2. 3101271,7.925,,S,,,
+3,1,"Jansson, Mr. Carl Olof",male,21.0,0,0,350034,7.7958,,S,A,,
+3,0,"Jensen, Mr. Hans Peder",male,20.0,0,0,350050,7.8542,,S,,,
+3,0,"Jensen, Mr. Niels Peder",male,48.0,0,0,350047,7.8542,,S,,,
+3,0,"Johansson, Mr. Gustaf Joel",male,33.0,0,0,7540,8.6542,,S,,285.0,
+3,0,"Johansson, Mr. Nils",male,29.0,0,0,347467,7.8542,,S,,,
+3,0,"Johnson, Mr. Alfred",male,49.0,0,0,LINE,0.0,,S,,,
+3,0,"Johnson, Mr. William Cahoone Jr",male,19.0,0,0,LINE,0.0,,S,,,
+3,1,"Jonsson, Mr. Carl",male,32.0,0,0,350417,7.8542,,S,15,,
+3,0,"Kalvik, Mr. Johannes Halvorsen",male,21.0,0,0,8475,8.4333,,S,,,
+3,0,"Karaic, Mr. Milan",male,30.0,0,0,349246,7.8958,,S,,,
+3,1,"Karlsson, Mr. Einar Gervasius",male,21.0,0,0,350053,7.7958,,S,13,,
+3,0,"Katavelas, Mr. Vassilios ('Catavelas Vassilios')",male,18.5,0,0,2682,7.2292,,C,,58.0,
+3,1,"Kelly, Miss. Mary",female,,0,0,14312,7.75,,Q,D,,
+3,0,"Kelly, Mr. James",male,44.0,0,0,363592,8.05,,S,,,
+3,1,"Kink-Heilmann, Miss. Luise Gretchen",female,4.0,0,2,315153,22.025,,S,2,,
+3,1,"Kink-Heilmann, Mr. Anton",male,29.0,3,1,315153,22.025,,S,2,,
+3,1,"Kink-Heilmann, Mrs. Anton (Luise Heilmann)",female,26.0,1,1,315153,22.025,,S,2,,
+3,0,"Kraeff, Mr. Theodor",male,,0,0,349253,7.8958,,C,,,
+3,1,"Lam, Mr. Ali",male,,0,0,1601,56.4958,,S,C,,
+3,0,"Lam, Mr. Len",male,,0,0,1601,56.4958,,S,,,
+3,1,"Lang, Mr. Fang",male,26.0,0,0,1601,56.4958,,S,14,,
+3,0,"Larsson, Mr. Bengt Edvin",male,29.0,0,0,347067,7.775,,S,,,
+3,0,"Larsson-Rondberg, Mr. Edvard A",male,22.0,0,0,347065,7.775,,S,,,
+3,0,"Lemberopolous, Mr. Peter L",male,34.5,0,0,2683,6.4375,,C,,196.0,
+3,0,"Lennon, Miss. Mary",female,,1,0,370371,15.5,,Q,,,
+3,0,"Lennon, Mr. Denis",male,,1,0,370371,15.5,,Q,,,
+3,0,"Leonard, Mr. Lionel",male,36.0,0,0,LINE,0.0,,S,,,
+3,0,"Lester, Mr. James",male,39.0,0,0,A/4 48871,24.15,,S,,,
+3,0,"Lindblom, Miss. Augusta Charlotta",female,45.0,0,0,347073,7.75,,S,,,
+3,0,"Ling, Mr. Lee",male,28.0,0,0,1601,56.4958,,S,,,
+3,0,"Lithman, Mr. Simon",male,,0,0,S.O./P.P. 251,7.55,,S,,,
+3,0,"Lyntakoff, Mr. Stanko",male,,0,0,349235,7.8958,,S,,,
+3,0,"MacKay, Mr. George William",male,,0,0,C.A. 42795,7.55,,S,,,
+3,1,"McCormack, Mr. Thomas Joseph",male,,0,0,367228,7.75,,Q,,,
+3,0,"McGowan, Miss. Katherine",female,35.0,0,0,9232,7.75,,Q,,,
+3,0,"Meek, Mrs. Thomas (Annie Louise Rowley)",female,,0,0,343095,8.05,,S,,,
+3,0,"Meo, Mr. Alfonzo",male,55.5,0,0,A.5. 11206,8.05,,S,,201.0,
+3,0,"Mernagh, Mr. Robert",male,,0,0,368703,7.75,,Q,,,
+3,0,"Moutal, Mr. Rahamin Haim",male,,0,0,374746,8.05,,S,,,
+3,0,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",male,18.0,0,0,347078,7.75,,S,,,
+3,0,"Nankoff, Mr. Minko",male,,0,0,349218,7.8958,,S,,,
+3,1,"Nicola-Yarred, Master. Elias",male,12.0,1,0,2651,11.2417,,C,C,,
+3,1,"Nicola-Yarred, Miss. Jamila",female,14.0,1,0,2651,11.2417,,C,C,,
+3,0,"Nilsson, Mr. August Ferdinand",male,21.0,0,0,350410,7.8542,,S,,,
+3,1,"O'Driscoll, Miss. Bridget",female,,0,0,14311,7.75,,Q,D,,
+3,1,"Ohman, Miss. Velin",female,22.0,0,0,347085,7.775,,S,C,,
+3,1,"O'Leary, Miss. Hanora 'Norah'",female,,0,0,330919,7.8292,,Q,13,,
+3,1,"Olsen, Master. Artur Karl",male,9.0,0,1,C 17368,3.1708,,S,13,,
+3,0,"Olsson, Mr. Nils Johan Goransson",male,28.0,0,0,347464,7.8542,,S,,,
+3,0,"Olsvigen, Mr. Thor Anderson",male,20.0,0,0,6563,9.225,,S,,89.0,"Oslo, Norway Cameron, WI"
+3,0,"Oreskovic, Miss. Jelka",female,23.0,0,0,315085,8.6625,,S,,,
+3,0,"Oreskovic, Miss. Marija",female,20.0,0,0,315096,8.6625,,S,,,
+3,0,"Panula, Master. Eino Viljami",male,1.0,4,1,3101295,39.6875,,S,,,
+3,0,"Panula, Master. Juha Niilo",male,7.0,4,1,3101295,39.6875,,S,,,
+3,0,"Panula, Master. Urho Abraham",male,2.0,4,1,3101295,39.6875,,S,,,
+3,0,"Panula, Mr. Ernesti Arvid",male,16.0,4,1,3101295,39.6875,,S,,,
+3,0,"Panula, Mr. Jaako Arnold",male,14.0,4,1,3101295,39.6875,,S,,,
+3,0,"Panula, Mrs. Juha (Maria Emilia Ojala)",female,41.0,0,5,3101295,39.6875,,S,,,
+3,0,"Patchett, Mr. George",male,19.0,0,0,358585,14.5,,S,,,
+3,0,"Peduzzi, Mr. Joseph",male,,0,0,A/5 2817,8.05,,S,,,
+3,0,"Pekoniemi, Mr. Edvard",male,21.0,0,0,STON/O 2. 3101294,7.925,,S,,,
+3,0,"Perkin, Mr. John Henry",male,22.0,0,0,A/5 21174,7.25,,S,,,
+3,1,"Persson, Mr. Ernst Ulrik",male,25.0,1,0,347083,7.775,,S,15,,
+3,1,"Pickard, Mr. Berk (Berk Trembisky)",male,32.0,0,0,SOTON/O.Q. 392078,8.05,E10,S,9,,
+3,0,"Pokrnic, Mr. Tome",male,24.0,0,0,315092,8.6625,,S,,,
+3,0,"Rasmussen, Mrs. (Lena Jacobsen Solvang)",female,,0,0,65305,8.1125,,S,,,
+3,0,"Reynolds, Mr. Harold J",male,21.0,0,0,342684,8.05,,S,,,
+3,0,"Rice, Master. Albert",male,10.0,4,1,382652,29.125,,Q,,,
+3,0,"Rice, Master. Arthur",male,4.0,4,1,382652,29.125,,Q,,,
+3,0,"Rice, Master. Eric",male,7.0,4,1,382652,29.125,,Q,,,
+3,0,"Rice, Master. Eugene",male,2.0,4,1,382652,29.125,,Q,,,
+3,0,"Rice, Master. George Hugh",male,8.0,4,1,382652,29.125,,Q,,,
+3,0,"Rice, Mrs. William (Margaret Norton)",female,39.0,0,5,382652,29.125,,Q,,327.0,
+3,0,"Riihivouri, Miss. Susanna Juhantytar 'Sanni'",female,22.0,0,0,3101295,39.6875,,S,,,
+3,0,"Rouse, Mr. Richard Henry",male,50.0,0,0,A/5 3594,8.05,,S,,,
+3,0,"Rush, Mr. Alfred George John",male,16.0,0,0,A/4. 20589,8.05,,S,,,
+3,0,"Saad, Mr. Khalil",male,25.0,0,0,2672,7.225,,C,,,
+3,1,"Salkjelsvik, Miss. Anna Kristine",female,21.0,0,0,343120,7.65,,S,C,,
+3,0,"Saundercock, Mr. William Henry",male,20.0,0,0,A/5. 2151,8.05,,S,,,
+3,1,"Sheerlinck, Mr. Jan Baptist",male,29.0,0,0,345779,9.5,,S,11,,
+3,0,"Strandberg, Miss. Ida Sofia",female,22.0,0,0,7553,9.8375,,S,,,
+3,0,"Strilic, Mr. Ivan",male,27.0,0,0,315083,8.6625,,S,,,
+3,0,"Strom, Miss. Telma Matilda",female,2.0,0,1,347054,10.4625,G6,S,,,
+3,0,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",female,29.0,1,1,347054,10.4625,G6,S,,,
+3,1,"Svensson, Mr. Johan Cervin",male,14.0,0,0,7538,9.225,,S,13,,
+3,1,"Thomas, Master. Assad Alexander",male,0.4167,0,1,2625,8.5167,,C,16,,
+3,0,"Thomas, Mr. Tannous",male,,0,0,2684,7.225,,C,,,
+3,1,"Thomas, Mrs. Alexander (Thamine 'Thelma')",female,16.0,1,1,2625,8.5167,,C,14,,
+3,0,"Tikkanen, Mr. Juho",male,32.0,0,0,STON/O 2. 3101293,7.925,,S,,,
+3,0,"Tobin, Mr. Roger",male,,0,0,383121,7.75,F38,Q,,,
+3,1,"Tornquist, Mr. William Henry",male,25.0,0,0,LINE,0.0,,S,15,,
+3,1,"Touma, Master. Georges Youssef",male,7.0,1,1,2650,15.2458,,C,C,,
+3,1,"Touma, Miss. Maria Youssef",female,9.0,1,1,2650,15.2458,,C,C,,
+3,1,"Touma, Mrs. Darwis (Hanne Youssef Razi)",female,29.0,0,2,2650,15.2458,,C,C,,
+3,1,"Vartanian, Mr. David",male,22.0,0,0,2658,7.225,,C,13 15,,
+3,0,"Warren, Mr. Charles William",male,,0,0,C.A. 49867,7.55,,S,,,
+3,0,"Wenzel, Mr. Linhart",male,32.5,0,0,345775,9.5,,S,,298.0,
+3,0,"Wiklund, Mr. Karl Johan",male,21.0,1,0,3101266,6.4958,,S,,,
+3,0,"Zabour, Miss. Hileni",female,14.5,1,0,2665,14.4542,,C,,328.0,
+3,0,"Zabour, Miss. Thamine",female,,1,0,2665,14.4542,,C,,,
+3,0,"Zimmerman, Mr. Leo",male,29.0,0,0,315082,7.875,,S,,,

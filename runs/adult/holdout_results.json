@@ -1,0 +1,250 @@
+{
+  "dataset": "adult",
+  "n_test": 9758,
+  "chosen_model": "hist_gb",
+  "primary_metric": "roc_auc",
+  "threshold": 0.34,
+  "threshold_source": "train out-of-fold predictions (max F1)",
+  "metrics": {
+    "chosen": {
+      "accuracy": 0.8219,
+      "balanced_accuracy": 0.8003,
+      "precision": 0.6014,
+      "recall": 0.759,
+      "f1": 0.6711,
+      "brier_score": 0.1083,
+      "log_loss": 0.3377,
+      "roc_auc": 0.8953,
+      "average_precision": 0.7217
+    },
+    "logreg": {
+      "accuracy": 0.8216,
+      "balanced_accuracy": 0.7883,
+      "precision": 0.6067,
+      "recall": 0.7243,
+      "f1": 0.6603,
+      "brier_score": 0.1127,
+      "log_loss": 0.3511,
+      "roc_auc": 0.8857,
+      "average_precision": 0.6958
+    },
+    "dummy_prior": {
+      "accuracy": 0.7606,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "brier_score": 0.1821,
+      "log_loss": 0.5504,
+      "roc_auc": 0.5,
+      "average_precision": 0.2394
+    }
+  },
+  "ci95": {
+    "chosen": {
+      "accuracy": [
+        0.8142,
+        0.8294
+      ],
+      "balanced_accuracy": [
+        0.7908,
+        0.8101
+      ],
+      "precision": [
+        0.584,
+        0.6176
+      ],
+      "recall": [
+        0.742,
+        0.7773
+      ],
+      "f1": [
+        0.6559,
+        0.6855
+      ],
+      "brier_score": [
+        0.1044,
+        0.1124
+      ],
+      "log_loss": [
+        0.3267,
+        0.3492
+      ],
+      "roc_auc": [
+        0.8882,
+        0.902
+      ],
+      "average_precision": [
+        0.7007,
+        0.7408
+      ]
+    },
+    "logreg": {
+      "accuracy": [
+        0.8142,
+        0.8294
+      ],
+      "balanced_accuracy": [
+        0.7784,
+        0.7989
+      ],
+      "precision": [
+        0.588,
+        0.6245
+      ],
+      "recall": [
+        0.7068,
+        0.7432
+      ],
+      "f1": [
+        0.6445,
+        0.6753
+      ],
+      "brier_score": [
+        0.1087,
+        0.1167
+      ],
+      "log_loss": [
+        0.3407,
+        0.3629
+      ],
+      "roc_auc": [
+        0.8779,
+        0.8924
+      ],
+      "average_precision": [
+        0.6747,
+        0.7167
+      ]
+    },
+    "dummy_prior": {
+      "accuracy": [
+        0.7519,
+        0.769
+      ],
+      "balanced_accuracy": [
+        0.5,
+        0.5
+      ],
+      "precision": [
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.0,
+        0.0
+      ],
+      "f1": [
+        0.0,
+        0.0
+      ],
+      "brier_score": [
+        0.1777,
+        0.1866
+      ],
+      "log_loss": [
+        0.5407,
+        0.5605
+      ],
+      "roc_auc": [
+        0.5,
+        0.5
+      ],
+      "average_precision": [
+        0.231,
+        0.2481
+      ]
+    }
+  },
+  "lift_over_baselines_on_primary": {
+    "logreg": {
+      "mean": 0.0097,
+      "ci95": [
+        0.007,
+        0.0122
+      ]
+    },
+    "dummy_prior": {
+      "mean": 0.3953,
+      "ci95": [
+        0.3882,
+        0.402
+      ]
+    }
+  },
+  "cv_vs_holdout": {
+    "cv_mean": 0.8935,
+    "holdout": 0.8953,
+    "gap": 0.0018
+  },
+  "slices": {
+    "sex": {
+      "Female": {
+        "n": 3208,
+        "positive_rate": 0.1094,
+        "predicted_positive_rate": 0.1166,
+        "accuracy": 0.9155,
+        "recall": 0.6467,
+        "false_positive_rate": 0.0515,
+        "roc_auc": 0.9253
+      },
+      "Male": {
+        "n": 6550,
+        "positive_rate": 0.3031,
+        "predicted_positive_rate": 0.393,
+        "accuracy": 0.776,
+        "recall": 0.7788,
+        "false_positive_rate": 0.2252,
+        "roc_auc": 0.8688
+      }
+    },
+    "race": {
+      "Amer-Indian-Eskimo": {
+        "n": 98,
+        "positive_rate": 0.0918,
+        "predicted_positive_rate": 0.2449,
+        "accuracy": 0.8061,
+        "recall": 0.7778,
+        "false_positive_rate": 0.191,
+        "roc_auc": 0.8752
+      },
+      "Asian-Pac-Islander": {
+        "n": 295,
+        "positive_rate": 0.2847,
+        "predicted_positive_rate": 0.2983,
+        "accuracy": 0.8441,
+        "recall": 0.75,
+        "false_positive_rate": 0.1185,
+        "roc_auc": 0.8937
+      },
+      "Black": {
+        "n": 999,
+        "positive_rate": 0.1311,
+        "predicted_positive_rate": 0.1431,
+        "accuracy": 0.9019,
+        "recall": 0.6718,
+        "false_positive_rate": 0.0634,
+        "roc_auc": 0.9092
+      },
+      "Other": {
+        "n": 82,
+        "positive_rate": 0.1341,
+        "predicted_positive_rate": 0.0854,
+        "accuracy": 0.878,
+        "recall": 0.3636,
+        "false_positive_rate": 0.0423,
+        "roc_auc": 0.9091
+      },
+      "White": {
+        "n": 8284,
+        "positive_rate": 0.2536,
+        "predicted_positive_rate": 0.3242,
+        "accuracy": 0.8111,
+        "recall": 0.7668,
+        "false_positive_rate": 0.1739,
+        "roc_auc": 0.8913
+      }
+    }
+  },
+  "note": "Baselines are scored for reference only; the chosen model was fixed before the hold-out was opened."
+}

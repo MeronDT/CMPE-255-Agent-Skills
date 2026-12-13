@@ -1,0 +1,19 @@
+# Dataset contract for the Titanic task (OpenML id 40945, 1,309 passengers).
+name: titanic
+raw_path: data/raw/titanic.csv
+source: https://www.openml.org/d/40945
+target: survived
+positive_label: 1
+task: binary_classification
+# The moment the prediction is made. Anything not known at this moment is leakage.
+decision_time: "At boarding, before the voyage: predict whether a passenger survives."
+test_size: 0.2
+seed: 255
+# Columns whose values are shared by related rows (families travel on one ticket).
+group_columns: [ticket]
+# Subgroups that the final evaluation breaks results down by.
+slice_columns: [sex, pclass]
+# Keep each ticket group (family / travel party) entirely in train or entirely in test, and group the CV
+# folds the same way. Added after the first run's gate-1 critic found 42 % of test rows shared a ticket
+# with a training row (runs/archive/titanic_attempt1_blocked/agent_notes/06_critic_gate.md).
+split_group: ticket

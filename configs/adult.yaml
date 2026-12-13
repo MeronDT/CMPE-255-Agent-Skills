@@ -1,0 +1,12 @@
+# Dataset contract for the Adult / Census Income task (OpenML id 1590, 48,842 people).
+name: adult
+raw_path: data/raw/adult.csv
+source: https://www.openml.org/d/1590
+target: class
+positive_label: ">50K"
+task: binary_classification
+decision_time: "From a person's census answers about themselves, predict whether yearly income is above $50K."
+test_size: 0.2
+seed: 255
+group_columns: []
+slice_columns: [sex, race]

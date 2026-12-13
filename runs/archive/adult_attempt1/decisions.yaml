@@ -1,0 +1,16 @@
+dataset: adult
+drop_columns:            # copied from the leakage adversary's table (02_leakage_adversary.md), plus the policy drops below
+  - {column: capital-gain, reason: "Component of the same yearly income that defines class. A high range is almost purely >50K in train (ad-hoc check). Answered in the income section, so it is unavailable whenever income is unknown."}
+  - {column: capital-loss, reason: "Same-year income component from the same income section as the target. Not a pre-outcome attribute."}
+  - {column: fnlwgt, reason: "Post-collection sampling weight assigned by the Census Bureau, not a respondent answer. Near-chance signal. Quasi-identifier that trees can memorise."}
+  - {column: education, reason: "One-to-one duplicate of education-num. Keep the ordered numeric version."}
+  - {column: sex, reason: "Policy (feature engineer, not a leak): protected attribute excluded as a model input; kept only as an evaluation slice column via configs/adult.yaml slice_columns. relationship still proxies it, so slice metrics are mandatory."}
+  - {column: race, reason: "Policy (feature engineer, not a leak): protected attribute excluded as a model input; kept only as an evaluation slice column via configs/adult.yaml slice_columns."}
+numeric_features: [age, education-num, hours-per-week]
+categorical_features: [workclass, marital-status, occupation, relationship, native-country]
+engineered_features: []   # no registry entry applies to adult; capital_net / has_capital_gain / has_capital_loss are forbidden (inputs dropped)
+leakage_overrides: []     # the leakage adversary wrote none
+# modeling part (modeler, stage 5), pre-registered before any CV result exists; see agent_notes/05_modeler.md
+primary_metric: roc_auc        # fixed by the steward before the lock (note 01); positive_rate_train 0.2394 >= 0.20
+threshold_strategy: oof_f1     # no operating cost given; cut-off tuned on train out-of-fold predictions only
+candidate_models: [random_forest, hist_gb]   # baselines dummy_prior + logreg are always added

@@ -1,0 +1,19 @@
+dataset: adult
+drop_columns:            # copied from runs/adult/agent_notes/02_leakage_adversary.md drop table
+  - {column: capital-gain, reason: "Same-year component of the income target (a large gain implies >50K by arithmetic); not a census answer about oneself (02 F3; value-level purity confirmed in 03 E2)."}
+  - {column: capital-loss, reason: "Same-year income component, same reasoning and provenance doubt as capital-gain (02 F3; 03 E2)."}
+  - {column: fnlwgt, reason: "Census Bureau sampling weight computed after collection, not a respondent answer; near-chance signal (single_feature_auc 0.5182) and identifier-like cardinality (n_unique 24636) (02 F4)."}
+  - {column: education, reason: "1:1 duplicate of education-num (leakage_report.json redundant_pairs); keep the ordered numeric twin (02 F5)."}
+# Policy decision (04_feature_engineer.md): sex and race are NOT model inputs.
+# They stay in the data as slice columns (configs/adult.yaml slice_columns) for evaluation.
+excluded_by_policy:
+  - {column: sex, reason: "Protected attribute; excluded as an input by fairness policy. Still a slice column. Not sex-blind: relationship proxies sex (03 E3)."}
+  - {column: race, reason: "Protected attribute; excluded as an input by fairness policy. Still a slice column."}
+numeric_features: [age, education-num, hours-per-week]
+categorical_features: [workclass, marital-status, occupation, relationship, native-country]
+engineered_features: []   # registry has nothing leak-free for adult; capital_net / has_capital_gain / has_capital_loss read dropped columns (03 H11)
+leakage_overrides: []     # the leakage adversary wrote none
+# Modeler pre-registration (05_modeler.md, section "Pre-registration"), written before any CV result existed.
+primary_metric: roc_auc        # copied unchanged from 01_data_steward.md; average_precision reported as secondary
+threshold_strategy: oof_f1     # base rate 0.2394 makes a fixed 0.5 cut arbitrary; cut-off tuned on train out-of-fold predictions only
+candidate_models: [random_forest, hist_gb]   # baselines dummy_prior + logreg are always added; trees for non-monotone age / stepped education (03 H3, H4)

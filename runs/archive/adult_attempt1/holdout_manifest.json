@@ -1,0 +1,19 @@
+{
+  "dataset": "adult",
+  "seed": 255,
+  "test_size": 0.2,
+  "stratified_on": "class",
+  "n_raw_rows": 48842,
+  "n_exact_duplicates_dropped": 52,
+  "n_train": 39032,
+  "n_test": 9758,
+  "positive_rate_train": 0.2394,
+  "positive_rate_test": 0.2394,
+  "test_rows_with_feature_twin_in_train": 2,
+  "group_overlap_fraction": {},
+  "raw_sha256": "d273d956c28eba72241f69dcbb78e37e93862248503a1873fb44b9fc2a6ae00b",
+  "train_sha256": "c96216181186484c9bd976b63bc9ddddf4dd73a221555f96ceb277db62319a7a",
+  "test_sha256": "9730318242956079fccbf598241698e32900edc548f45d25b0f6ed5686ac2b35",
+  "relocked": false,
+  "forced_new_split": false
+}
